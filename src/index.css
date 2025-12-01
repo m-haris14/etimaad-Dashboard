@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+}
+
+
+
+@layer components {
+  .inputField{
+  width: full;
+  height: 2.2rem;
+  padding: 0.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.25rem;
+}
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* ---------- Dropdown Base ---------- */
+.select-dropdown {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  font-size: 14px;
+  color: #111827; /* dark text */
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  appearance: none; /* remove default arrow */
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 7.5L10 12.5L15 7.5' stroke='%23737474' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+  cursor: pointer;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* Hover and focus */
+.select-dropdown:hover {
+  border-color: #c7c7d9;
+}
+.select-dropdown:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(93, 186, 27, 0.283);
+}
+
+/* Scrollable dropdown for many options */
+.select-dropdown[multiple],
+.select-dropdown[size] {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+/* ---------- Option Styling (limited by browser) ---------- */
+.select-dropdown option {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #111827;
+  background-color: #fff;
+}
+
+/* Hover style for Firefox only (Chrome/Safari do not fully support option hover) */
+.select-dropdown option:hover {
+  background-color: #eef2ff;
+  color: #1f2937;
+}
+
+/* Selected option */
+.select-dropdown option:checked {
+  background-color: #dbeafe;
+  font-weight: 600;
+  color: #1e3a8a;
+}

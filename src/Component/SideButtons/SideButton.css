@@ -1,0 +1,46 @@
+.sideText{
+    color: #003366;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.sideText.active{
+    color: white;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.icons{
+    margin: 0 8px 0 20px;
+    color: #003366;
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons.active{
+    margin: 0 8px 0 20px;
+    color: white;
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.SideButton {
+    color: #003366;
+    width: 13rem;
+    height: 3rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: 0.8rem;
+}
+
+.SideButton.active {
+  background-color: #003366;
+  color: white;
+  font-weight: bold;
+}

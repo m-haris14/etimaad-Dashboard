@@ -1,0 +1,999 @@
+[Music]
+[Music]
+w
+[Music]
+asalam
+alikum I am fi and this is formal
+methods for software engineering and
+today today is our first lecture lecture
+number
+one now what are formal methods if you
+look at any dictionary you will find out
+that formal means
+definite
+orderly or method
+methodical that means something which is
+definite which is done with the
+discipline that is what formal is
+in software engineering or computer
+science formal methods is a branch of
+both these disciplines that is software
+engineering and computer science in
+which we argue and analyze the computer
+programs using mathematical techniques
+and formal
+techniques in formal methods in software
+engineering uh these Tech techniques are
+used to specify
+programs not just to specify programs
+that is to define the meaning of what
+this program is supposed to do but also
+we will be talking about uh verification
+of these programs that is once the
+program is
+written uh do we how do we prove that
+this program actually fulfills the
+specifications or the requirements of
+what this program was supposed to do so
+this is specification as well as
+verification formal methods are also
+used for constructing programs that is
+we develop a program which is provably
+correct that is a program that is we say
+that we write this program in a way that
+each
+step uh that we take in writing this
+program actually leads us towards the
+final solution and we follow the
+methodology or a proper method through
+which we make sure that we do not take
+any wrong steps so this is what foral
+methods is all about and we will be
+talking about these different foral
+methods in more
+detail there are number of different uh
+techniques and tools available and we
+shall be talking about those different
+tools and techniques in this
+course par methods uh uh the area
+started by the two most famous computer
+scientists that is dtra and Tony
+and they have developed a lot of uh uh
+techniques and uh the uh methodology
+behind what we call foral methods today
+these forign methods uh uh we will be
+talking about we will be looking at what
+is know known as horse logic which is
+basically uh the basic of all foral
+methods uh that is all formal methods
+they are based upon the techniques
+developed by Tony and dier so
+these are the two main people there have
+been many other people who have
+contributed in this field and we shall
+be talking about those people in more
+detail now the question arises why
+should be develop formal techniques or
+why should we study formal techniques
+that is what is wrong with what we
+already do that is if we can call it
+informal what is wrong with that
+technique why should we at all have a
+formal technique and this is what this
+course is all about and we shall be
+talking about this in more detail
+especially in today's
+lecture if we look at the history of uh
+our software
+the history of software has been you
+know full with uh what we call notorious
+bugs bugs that have caused huge losses
+Financial as well as uh u in terms of
+deaths causing deaths to people okay and
+there have been a long list of there has
+been a long list of those kind of
+defects reported in the literature and
+if you just look around you will find
+find many such defects that people have
+quoted in different books and different
+uh articles and so and so forth so I
+will just be talking about a few of them
+right
+now uh the bite magazine published uh a
+list of notorious bugs what are those
+notorious bugs let us look at a few of
+them it is a long list of those bugs but
+you know uh at this moment we will be
+talking about only a few of those bugs
+so let us first look at that uh short
+list of those
+bugs the first in our list is what is
+known as the thak 25 bug also known as
+the bug that killed this is a bug that
+was reported in
+1987 and uh in the last 2 years that is
+from 85 to
+87 uh there was a software problem in
+this machine which was supposed to give
+radiation treatment to cancer patients
+and uh because of the software error
+several deaths were caused because of
+that software error and over radiation
+so the controller which had a bug uh in
+its software could not control the
+radiation and it resulted in several
+deaths so this is one uh example where
+the software error actually caused a
+number number of deaths and later on it
+was uh fixed but the damage had already
+been
+done the second uh bug in my list is the
+AT&T long distance
+breakdown the AT&T long-distance
+breakdown bug was reported in 1990
+actually what happened was there was
+some ill-placed break statement in the
+code and probably uh you have seen that
+in other examples also uh especially in
+our software engineering course uh the
+same example was quoted but anyway there
+was an ill-placed uh break statement in
+the court which caused this error uh
+which caused the onethird of the entire
+American uh longdistance Network to go
+down for more than 9 hours and that
+caused huge losses not just to the the
+AT&T but also to the banks and other
+credit companies which were using that
+network uh for their ATM machines and
+the credit uh uh card processing so just
+one software bug uh resulted in a
+breakdown of more than 9 hours of uh
+long distance AT&T network causing huge
+millions of dollars of
+losses the third problem in my list is
+um also a very well-known patriate
+missile problem which was reported in
+the 1991 Gulf War in this particular
+case uh what happened was that you know
+this uh missile was uh actually supposed
+to hit an incoming scud missile uh that
+an Iraqi Army had launched but instead
+of of actually hitting this SC missile
+uh this uh came back and hit the uh
+troops their own troops the American
+troops who were sitting in Barrack and
+killing more than 28 people and injuring
+uh many more so once again a software
+defect that resulted in deaths of many
+people so as you can see that you know
+these examples have shown that uh a
+software problem could cause uh large uh
+uh loss in terms of uh lives and also in
+terms of financial losses but there are
+many more
+examples uh one of uh another very
+famous example is what is the Pentium
+bug uh this Pentium bug was uh there was
+a software error in the micro code of
+the pantium processor uh and which
+resulted in some miscalculations in its
+floating Point uh arithmetic unit so
+which resulted in Intel they had to take
+this uh Pentium uh processor back and
+that caused more than $400 million of
+loss to Intel uh company and once again
+a small software error caused a huge
+financial loss to the
+organization so basically basically the
+point here is that you know uh software
+is present in everywhere in every uh
+thing that we are using today uh from
+our microwave ovens to our cars to our
+computers everywhere and the use of
+these uh computers and the software
+which is actually governing that
+computer is going to
+expand this will result in a lot of
+software that will be
+written now what does that mean that
+means a small software error could cause
+your microwave oven to actually explode
+cause uh deaths within our households
+and so and so forth so we have to be
+very very careful when we write software
+for these kind of devices where the uh
+system failure can cause a loss which is
+is much more than the system itself uh
+for example if a life is lost that means
+you know we are going to lose a lot just
+because of a software failure so what
+can be done this is what the topic of
+our discussion and this is what formal
+methods are all
+about now producing high quality
+software is what is desirable you know
+this is what we want to do because we
+don't want uh Financial or uh loss of a
+life because of the
+software how can we uh increase the
+quality of software we have uh studied
+those techniques also and some of those
+techniques include testing the software
+properly now the question is can we
+properly test the software or can we
+thoroughly test the software so that
+there are no bugs to be found uh later
+on when the program actually goes into
+execution there is a famous saying by uh
+digra that you can only
+prove uh the presence of a defect by
+testing the system but you cannot prove
+the absence of a defect so that is
+testing can only show if there is a bug
+present but if testing does not show
+that uh there was no bug or it does not
+uncover any of the defects in the
+software that does not mean that there
+are no defects in the
+software you know we all know this thing
+from our mathematical
+background when we have uh a theorem to
+prove all you have to do is you have to
+provide a counter example to disprove
+the theorem that is you know if we say
+that this is the theorem all we have to
+show one example which does not fulfill
+the condition and hence we say that this
+theorem is not correct but on the other
+hand you keep on giving
+examples of
+something uh but that would not still
+prove that the theorem is correct a very
+simple example is that is let us just
+assume that we say all numbers are less
+than 1,000 this is our
+theorem in order to prove this we try to
+give
+examples and we say 1 is less than 1,000
+that means you know the theorem holds
+then we say 2 is less than 1,000 theorem
+holds 10 is less than 1,000 theorem
+holds 50 is less than 1,000 theorem
+holds 100 is less than 1,000 theorem
+holds and and so and so
+forth now we have given several examples
+of numbers in which we have shown that
+you know all these numbers were less
+than 1,000 so that means the theorem was
+holding uh and the theorem was that all
+numbers are less than
+1,000 giving those many examples and in
+fact you can have infinite number of
+examples because all negative number
+numbers they are going to be less than
+1,000 therefore you can have infinite
+number of examples that will show that
+all those numbers are less than 1,000
+but that does not mean all numbers are
+less than 1,000 now you know that
+basically shows this is just one very
+simple example maybe it looks trivial it
+looks very silly kind of example but it
+is a very simple example that simply
+tells you simply shows that if you can
+show infinite number of example even
+then it is not possible that does not
+mean that that proves a theorem so what
+do we need to do we need to actually
+prove the theorem using a formal proof
+of the theorem if we can provide a
+formal proof only then we say that the
+theorem is correct otherwise we cannot
+say the theorem is incorrect so there
+are two things here in order to show
+that the theorem is incorrect you can
+either provide a formal proof of
+incorrectness or you can provide a
+counter
+example both of these will work but in
+the case uh that you want to prove that
+the pro uh the theorem is
+correct you can only do that if you show
+it with the help of formal proofs
+now what does it have to do with testing
+and quality of
+code
+testing as you
+know when we write a test case a test
+case is
+nothing but an
+example a scenario that we run and
+execute and we show the working of the
+program now if one particular scenario
+works
+that does not mean that all scenarios
+will
+work can you have all possible scenarios
+enumerated once again you know uh it is
+not possible to have all possible
+examples and
+scenarios and test those scenarios using
+our standard testing techniques what
+does that mean you know let us look at
+this very simple example
+now let us look at this very simple
+requirement we want to write a program
+to test for the equality of two strings
+so given two strings this program would
+tell whether the two strings are equal
+or not equal so this is what the program
+is and we have to write the test cases
+to test the program so let us first look
+at the test cases the name of the uh
+function is is equal uh it takes two
+strings as parameters and so we write
+these different test cases the first
+test case is uh is equal so we have the
+first string as the cat the second
+string as the dog and the expected
+outcome of this uh test case is false
+result the second case is we have the
+same is equal function and the two
+parameters the first is testing and the
+second uh parameter is testing that is
+we give the same string and the expected
+outcome is true now we have a third case
+in which we the two parameters are the
+first parameter is house and the second
+parameter is home and the expected
+outcome is false so we can write many
+test cases just like that I mean we can
+have strings where we can have some
+numeric values we can have strings where
+we can have some you know non numeric
+Alpha Characters for example special
+characters uh and so and so forth we can
+have empty strings we can have those
+kind of things and we can test our
+program using all those different test
+cases but would that actually help us
+uh it may or it may not it may find an
+error or it may not find an error uh in
+fact the three test cases that we have
+uh seen here I'll show you in a minute
+the program or the code written for this
+uh is equal function and then we shall
+analyze those three test cases and see
+whether those test cases actually give
+the right answer or not that is do they
+catch the problem uh or do they properly
+test the system or not so here is our
+code uh the sample code and this code
+was actually written by a student in a
+class um there is a slight modification
+in this course that I have done but this
+is an actual example of the code here is
+the body of the
+code we have this equal is uh equal
+equal to St Str Len string 1 equal equal
+s Str Len string 2 so that is uh it is
+checking for the length of the two
+strings and if the length of the two
+strings is equal that means that you
+know we set the value of this equal
+which is a Boolean variable to be equal
+to true if the length of these two
+strings is not
+equal uh then the value of this equal uh
+Boolean variable would be set to false
+so uh the next if statement that is if
+equal in this particular case this
+condition will be false and hence we
+will come out of this uh without going
+into the for Loop or the if
+statement and return the value which is
+the false value so in that particular
+case we are done that is if the two
+strings are of different
+length that means they are not equal and
+hence we return an answer which is false
+now if the two strings have uh equal
+length then you know this is what we do
+that is we go inside the if statement
+and inside this if statement we check
+the strings one character at a time so
+this is the for Loop and this is uh how
+we are checking it now if you look at it
+carefully if you pay
+attention you will see that uh this code
+actually is incorrect what it does can
+you you know see it you know when uh
+does the value of equal changes if the
+value of equal is
+Set uh with every
+iteration and it is set either equal to
+true or false depending upon the ith
+character in both these strings if the I
+character is uh equal that is uh in both
+these strings the I character is the
+same then this value will be equal to
+True otherwise the value will be equal
+to false so the value if the value has
+been set to be equal to false if the
+next character is true that is if the
+next characters are equal the value
+would again be set to true and
+ultimately what happens is that you know
+it basically checks whether the last
+characters in the strings that is the
+last character in both these strings if
+they are unequal then here the Wen
+variable will be equal to false if the
+last characters are equal the value will
+be true and hence you know we will only
+you know give the answer based upon the
+last character in this and hence if
+there are two strings of equal length
+which
+differ otherwise but do not differ in
+the
+last character that is if we have two
+different strings for example house and
+mouse
+these are two different strings but
+since they do not differ in the last
+character our program will give a true
+answer that is it will give the result
+that both these strings they are
+equal so basically you
+saw
+cases that may not find the error and in
+fact if we you know analyze this program
+from a statistical point of view and if
+we say that there were uh only 26
+characters you know there were no uh
+numeric characters or there were no
+lowercase and uppercase kind of
+Distinction or there were no uh special
+characters so we are just working with
+only 26 characters then the probability
+of finding an error is 1 / 26 that is
+you know Finding coming up with a string
+or a set of strings uh where the strings
+are actually different but they have the
+same last character so that means you
+know having the same last character the
+probability is 1/ 26 uh that is 1
+divided by the total number of
+characters that we are working with so
+if we have uh uh in such cases test
+cases the probability of finding an
+error by those n test cases is 1 - 25 /
+26 6 ra to the power n you know you see
+this number 1 - 25 26 to the power n 25
+26 is a fraction you raise it to any
+power you know this number will still
+not be equal to zero so the finding the
+probability of this number that is 1
+minus this number is still going to be
+more than zero that is uh from a
+statistical point of view it is almost
+impossible it is impossible from
+thetically uh to you know make sure
+that give
+100% uh satisfaction that you know we
+have uh checked this program to our
+satisfaction and we are sure that there
+are not going to be any errors in this
+program no number of test cases can
+assure you this
+thing the same uh kind of uh phenomena
+can be seen with the help of uh
+structural
+testing so far you know the strings uh
+matching function we were using what is
+the blackbox testing what is called the
+blackbox testing in structural testing
+you know what we do is we look at the
+structure of the program this structural
+testing is also called or known as the
+white box testing where we actually look
+at the code we look at the structure of
+the program and we make what is called a
+flow graph and then analyze the for
+graph and uh look at uh uh try to
+develop different test cases to test
+different components of that flow graph
+what are those different components of
+the flow graph once again you know just
+as a uh reminder you know let's look at
+some of those components basically there
+are four different components that is we
+have have the sequence we have the
+selection and there are different types
+of selections we have a simple if
+statement we have if then else statement
+we have the case statement and then
+there is the loop so we make the
+structure of a program using those uh
+four five different structures and then
+analyze it so let us first look at those
+four five different structures and look
+at one example of program of and its uh
+corresponding flow graph and then we
+will talk about about the limitations of
+uh uh testing when we do structural
+testing as well so let us look at those
+notations the first one here is a
+sequence so sequence is represented by
+two nodes an arrow taking you from one
+node to the other so this flow graph is
+going to be a directed graph in which
+the nodes they represent different
+components and you know the arrows they
+show you the path that is the mechanism
+of the set of statements that you can
+take you from one node to the other so
+in the case of uh a simple if statement
+which is our second uh component or low
+graph notation if the condition is true
+we go to the intermediate node here if
+the condition is false we go directly to
+the outside of this if statement so
+hence we have this kind of structure in
+our flow graph for a simple if statement
+in the case of if then else uh statement
+you know we have two paths if the
+condition is true we take one path if
+the condition is false we take another
+path and each path has a nonempty set of
+statements and hence we have a node
+there so we have a node which represents
+those the body of the If part and the
+body of the else part and you know at
+the end both of these they join at the
+end of the if statement and we have the
+case statement where we have the
+multiple paths it is very very similar
+to if else statement and you know except
+that we have more than two paths here
+then finally we have the loop structure
+the first node represents where the
+condition is that if the condition is
+true we go inside the body of the loop
+otherwise we go out of the loop and if
+we go inside the body of the loop we
+execute the body of the loop and then we
+come back to the first statement and
+test the condition again and if the
+condition is true we will go back again
+inside the body otherwise we'll come out
+of the loop so this is what the loop is
+and here is uh a very simple kind of a
+program a very well-known bubble s
+program and the corresponding uh flow
+graph in this I have marked uh different
+statements as number one 2 3 4 5 6 7 and
+8 and those are the points where uh
+a decision takes us so for
+example we will enter into the while
+loop from one to two and this is where
+the uh condition is checked that is what
+is the value of this Boolean variable
+sorted if it is false uh we will come
+out of this uh V Loop and you know that
+will take us to statement number eight
+or position number eight in our program
+there is no statement corresponding to
+position number eight so other we go
+inside the body of the loop and that
+will ultimately take us into the for uh
+loop and once again there is uh this I
+is less than size which basically is a
+check if uh this check is false then
+that will take us to the to outside the
+for Loop and will take us to statement
+number seven or the position number
+seven which is the um end of the V Loop
+which will take us back to the start of
+Y Loop and we will check this condition
+for sorted again and otherwise if uh uh
+the condition in the forse statement
+that is I is less than size minus one is
+uh true in that particular case we will
+go inside the for for Loop and there we
+have the if statement and if statement
+is uh structured using our if if
+statement structure this is simple if
+statement with no else part here so if
+the condition here is true at Point
+Point number four we'll go to five and
+then we go to point number six otherwise
+we go directly to point number six and
+that will take us back to the start of
+the for Loop and we'll check the
+condition again so this is the flow
+graph for a simple bubble sort program
+so what we do is uh we take our program
+and using these simple components we
+make the flow graph for this kind of
+program this flow graph helps us in uh
+understanding the structure of the
+program and based upon the structure of
+the program we try to write uh use test
+cases uh to test the different
+components of the flow graph and make
+sure that these different components
+have been tested and so we try to ensure
+the quality or improve the quality or
+Testify the quality uh and you know but
+again there are certain kinds of
+limitations with this kind of testing
+what are those limitations if you
+remember there are three types of uh
+tests that we can have or three types of
+coverages that we can look for so given
+a flow graph given the structure of a
+program in terms of flow graph we can
+have what is known as the statement
+coverage the statement coverage
+basically means that you know we write a
+set of test cases a suite of test cases
+uh by which we execute each and every
+statement so we make sure that at least
+every statement has been executed at
+least once so that is what statement
+coverages so basic purpose of this thing
+is that you know all the statements uh
+in our program have been at least
+executed once have been executed that
+means you know no part of the system or
+no part of the program has uh is there
+which has not been tested so this is one
+level of uh coverage the second level of
+coverage is known as the branch coverage
+what is Branch coverage what we try here
+is that you know we identify different
+branches in our program and we try to
+test all the branches so we come up with
+a set of test cases which test all the
+branches that is we try that all
+different branches have been taken so
+once again you know that is the second
+level of coverage that we try to ensure
+and finally the third level of coverage
+is what is a path coverage what is a
+path coverage means that what we try to
+do here is we try to execute all
+possible paths in our program from start
+to end and if we can do that that shows
+that you know there is no possible path
+uh which has not been tested which has
+not been explored and hence uh that is
+the only way that we can have to show
+that the program actually works that is
+if we can uh enumerate all possible
+paths in our program and then write test
+cases for those then we will be able to
+handle that kind of
+situation so these are the three basic
+purposes uh the uh statement coverage is
+the lowest level of coverage the branch
+coverage is the next higher level of
+coverage and then the path coverage is
+the ultimate level of coverage and that
+basically means that if we can have the
+path coverage
+uh that uh means that you know we have
+enumerated we have exhausted all
+possible permutations of the program and
+hence we are sure that this program will
+actually work but you know what is the
+problem why can't we have such a thing
+that is why can't we just have the
+statement uh the the path coverage the
+path coverage as we have already seen is
+something which requires to enumerate
+all the paths
+and possibly write the test cases for
+all those different pads that are there
+and hence you know uh can we actually do
+it or not let us look at it with the
+help of a very simple example so let us
+go back to the uh flow graph of a very
+simple program and see how many
+different paths are required in that
+particular program here is a very simple
+for graph in which we have um a loop of
+for Loop and inside the for Loop there
+is an if then else uh condition so
+nothing very complicated very simple
+kind of program the foral statement and
+the if statement so there are paths for
+example there is a path from 1 to five
+other paths are for example we start
+from one we go to two we go to four we
+come back to one we go to two we come to
+four we come back to one and then we go
+to Five this is one path another path
+could be we go to one we go to two we go
+to four we go to 1 we go to three we go
+to four we go to one we go to two we go
+to four we go to 1 and we go to five so
+this is yet another path now the
+question is how many different paths are
+there if you look at this program
+carefully you know there are two
+possible
+branches that means you know every
+iteration uh we have two choices we can
+either go to from one to two or from 1
+to three so if we have n iterations that
+means there are going to be 2 to power n
+different
+choices that means each choice will
+present a path because that will be a
+different path depending upon Which
+choice did you take I have given you a
+few examples earlier on that means you
+know for n iterations there are going to
+be 2 to^ N different paths so if we have
+uh this n the value of n to be equal to
+10 we have 1,24 pths and if the value of
+n is 20 we are going to have over 1
+million pads so basically we have seen
+that you know for this kind of a very
+simple program in which there is only
+one if statement and there is a very
+simple for Loop there for the value of n
+to be equal to 20 that is if this Loop
+iterates 20 time times then there are
+over 1 million possible paths can you
+really test this kind of a program can
+you have 1 million uh different test
+cases to test all these different
+paths the answer obviously is no it is
+not going to be feasible to do that and
+you know mind you that n is uh the value
+of n to be equal to 20 is a very small
+number so we cannot have those many test
+cases even for those small values of N
+and hence you know we are back to the
+same uh situation that is we are not
+going to have uh these test cases where
+we can have the set of test cases which
+can actually show that the program in
+fact has no defects in it it is defect
+free it is error free there are no bugs
+and we can rely upon that program so
+does that mean that we will have to live
+with with the same kind of situation
+where we write a piece of software to
+control an atomic reactor for
+example and unfortunately we cannot test
+the
+software and that results in one day
+some malfunctioning some error condition
+which we did not check and that
+condition resulted in you know this
+Atomic reactor Failure Its control not
+properly functioning or shutting the
+system down at time could we have a chal
+where there were the loss of thousands
+of lives could we have another uh
+Patriot missile uh kind of explosion
+could it be that you know uh software
+which is controlling an
+aircraft fails and the aircraft
+crashes those are very serious scenarios
+you know scary scenarios not just
+serious you know would you want to fly a
+plane in which you are not very sure
+about the quality of the
+software uh things can happen obviously
+there is no guarantee anywhere in life
+but you know one would
+want that you know we have the software
+which is
+reliable in
+1996 uh the uh committee on Information
+Technology the president's Information
+Technology uh uh
+committee presented uh uh a report to
+President Bill Clinton which uh
+basically says that you know we know how
+to write software which works for 95% of
+the time but we don't know how to write
+software which works for 100% of the
+time which is
+reliable for these kind of systems where
+the uh software failure or the system
+failure uh the loss of that kind of
+failure is much more than the system
+itself we can lose human lives we can
+have huge financial losses just because
+of some error in our software so is 95%
+good enough you know you fly your plane
+95 100 times and out of these 100 times
+if it starts to crash five times we are
+going to have a
+problem so you know what is the problem
+what is the solution to this kind of
+problem the solution to this kind of
+problem is what is formal
+methods what we do in formal methods is
+we try to develop models of the
+system just like we have models in our
+physics or chemistry or those other
+Sciences here in computer science and
+software engineering we also tried to
+develop models and with the help of
+those models we will argue about the
+correctness of those models or those
+softwares using mathematical techniques
+which are basically our formal logic
+techniques the predicate calculus and
+the propositional calculus and there are
+other things that we will be using so
+this is what we will be looking at and
+we will be doing in our formal methods
+that is how to to apply these formal
+techniques to first of all build the
+models and then argue about those models
+now let us look at uh a model what is a
+model and why do we actually need a
+model and how does this model actually
+help us we will uh analyze this thing we
+will look at this thing with the help of
+a game known as dig extras game this dig
+extras game is presented to you uh uh
+with the help of these slides and we are
+going to talk about this D Str game in a
+minute so let us go back to the slides
+and have a look at digor game what this
+game is all about and what can we see
+about it now this game is a very simple
+game you know what we have is we have a
+Jar full of white and black balls let's
+say we have W number of white balls and
+B is the number of black balls in the
+jar now the game is very simple you know
+what we do is we you know reach inside
+the jar and we pull two balls back those
+two balls can be of the same color and
+they can be of different color so that
+is the two balls could be one black and
+one white or the two balls could be both
+white or both black so these are the
+three possible combination now the game
+is like this that we have uh you know if
+we pull back to balls which are of the
+same color that is two white balls or
+two black balls we put one black ball
+back into the jar if the two balls are
+of different color that is one is white
+and other one is black then we put the
+white ball back into the jar so we pull
+two balls from the jar uh from these two
+we simply look at the uh balls if they
+are of the same color we uh put a black
+ball bag if they are of different color
+we put a white ball bag so in it is
+possible that you know we keep pulling
+the white balls so we have to put a
+black ball back into the jar for that
+let us assume that we have an infinite
+supply of black balls available so we
+have a number of black balls available
+so that you know when we pull the two
+white balls we can put one blackb in so
+this is a very simple game a very simple
+you know rule two rules now the question
+is given that we have W number of white
+balls and B number of black balls inside
+the
+jar and we play this game you
+know first question is uh does the game
+ever
+stop and The Game Stops when we do not
+have a rule to apply so this is the
+first question and the answer to that
+question is very simple the game will
+stop because you know every time we pull
+two bag uh two balls from the jar and
+put one back in that means you know
+every time we are reducing the number of
+balls by one and hence you know we will
+be ultimately left with only one ball
+and since there is no rule for one ball
+so the game will stop so this is the
+answer to that question is very
+simple now the second question is more
+interesting
+question the question is can you
+determine the color of the last
+ball that is you know given W white
+balls and B black balls in the jar can
+you determine the color of the last
+ball you know let us play a few games so
+that you know you understand understand
+what this thing is all about let us
+start with only one uh ball in the uh
+jar so if there is only one
+ball this could be black or white and
+since there is no rule to apply there is
+the last ball in the jar and hence that
+is what the color of the last ball is so
+one ball game is a very simple game let
+us play two ball game
+with two balls we have you know there
+are three possible combinations both
+white both uh uh black balls one white
+and one black so we pull one back from
+the uh the pair from the jar and both of
+these if they are of different color
+that is one black and one white we will
+put the white ball back so that is the
+color of the last ball if if both of
+these they are of the same color that is
+we had two white balls and two black
+balls we will put the black ball in and
+that will be the color of the last ball
+so you can play any number of games you
+can have a three ball game four ball
+game and so and so forth now the
+question is once again what is the color
+of the last ball given that we have W
+white balls and B black balls can you to
+determine the answer I'm not going to
+talk about the answer in this lecture
+you know think about this question work
+on that question and we'll discuss this
+problem in our next lecture that is and
+then we will see how these formal
+methods and formal techniques and the
+models that we build using these formal
+techniques can help in arguing about a
+certain outcome and help us in
+understanding and analyzing the system
+so kindly uh look at this example and
+work on this example uh so that you know
+let's see if you can find the answer and
+can come up with the color of the right
+at the last ball that is there May
+inshallah lecture may we will discuss it
+uh in the class and in the lecture and
+give you the answer and show you how to
+do it but you know try to do it yourself
+also so wrapping up uh what are foral
+methods and why do we need foral methods
+we saw that uh software is everywhere
+and it is uh controlling very critical
+systems it is controlling our financial
+institutions it is controlling embedded
+devices it is controlling some very
+critical devices such as cruise missiles
+uh the aircraft and the atomic reactors
+and so and so forth and uh you know it
+is used in Health Sciences and used in
+all kinds of industri
+and a small problem in the software can
+cause huge losses huge damages and that
+can also result in loss of life so not
+just Financial losses but also lives are
+at risk so what we need is we need
+reliable systems we need systems that
+work we do not need systems that work
+for 95% of the time we need systems that
+work for 100% of time and they are
+reliable like other systems that we have
+for example in our other engineering and
+Sciences disciplines the bridges and the
+machines and so and so forth so uh these
+uh for this we need foral methods
+inshallah we will be discussing that in
+the next lecture until then and Asam
+[Music]
+[Applause]
+[Music]

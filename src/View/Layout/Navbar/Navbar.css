@@ -1,0 +1,73 @@
+.navbarWrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding:10px 20px 10px 20px ;
+    border-bottom: 1px solid silver;
+}
+
+.leftSide{
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    height: 2.5rem;
+    width: 2.5rem;
+    font-size: 1rem;
+    margin-right: 0.5rem;
+    background-color: #004891;
+    border-radius: 10px;
+}
+
+.upperName{
+    font-size: 1rem;
+    color: #004891;
+    margin: 0;
+}
+
+.lowerName{
+    margin: 0;
+    color: rgb(56, 56, 56);
+    padding-top: 3px;
+    font-size: 0.7rem;
+}
+
+/* Rigth Side of Navbar */
+.rightSide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Profile{
+    margin-right: 15px;
+    text-align: end;
+}
+
+.upperProfile{
+    font-size: 0.9rem;
+    margin: 0;
+    align-items: end;
+}
+.lowerProfile{
+    margin: 0;
+    color: rgb(81, 78, 78);
+    padding-top: 3px;
+    font-size: 0.7rem;
+}
+.logout{
+    border: 1px solid silver;
+    border-radius: 5px;
+    width: 6rem;
+    height: 2rem;
+    font-weight: bolder;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}

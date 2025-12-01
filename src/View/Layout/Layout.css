@@ -1,0 +1,66 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  height: 14%;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  margin-top: 7%;
+  overflow: hidden;
+}
+
+.sideBar {
+  position: fixed;
+  top: 14%;
+  left: 0;
+  width: 19%;
+  height: 86%;
+  background-color: #f4f4f4;
+  border-right: 1px solid #ccc;
+  border-bottom-right-radius: 10px;
+  overflow-y: auto;
+}
+
+.empSideBar {
+  position: fixed;
+  top: 14%;
+  left: 0;
+  width: 15%;
+  height: 86%;
+  background-color: #f4f4f4;
+  border-right: 1px solid #ccc;
+  border-bottom-right-radius: 10px;
+  overflow-y: auto;
+}
+
+.page-body {
+  margin-left: 18%;
+  padding-left: 1rem;
+  width: 100%;
+  height: calc(100vh - 20%);
+  overflow-y: auto;
+  background-color: #fff;
+}
+
+.emp-page-body {
+  margin-left: 15%;
+  padding-left: 1rem;
+  width: 100%;
+  height: calc(100vh - 20%);
+  overflow-y: auto;
+}
